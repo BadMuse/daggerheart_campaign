@@ -1,2 +1,1 @@
-![The River Inlet](/images/
-RiverInlet.png)
+![The River Inlet](Images/RiverInlet.png)
