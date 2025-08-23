@@ -1,8 +1,7 @@
 ---
 longform:
   format: scenes
-  title: Daggerheart Campaign 1
-  workflow: Default Workflow
+  title: DaggerheartCampaign1
   sceneFolder: /
   scenes:
     - Introduction
