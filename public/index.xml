@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Quartz 4</title>
+      <link>https://quartz.jzhao.xyz</link>
+      <description>Last 10 notes on Quartz 4</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>The River Inlet</title>
+    <link>https://quartz.jzhao.xyz/DaggerheartCampaign1/Part1/The-River-Inlet</link>
+    <guid>https://quartz.jzhao.xyz/DaggerheartCampaign1/Part1/The-River-Inlet</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 23 Aug 2025 03:32:40 GMT</pubDate>
+  </item><item>
+    <title>Index</title>
+    <link>https://quartz.jzhao.xyz/DaggerheartCampaign1/Index</link>
+    <guid>https://quartz.jzhao.xyz/DaggerheartCampaign1/Index</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sat, 23 Aug 2025 03:09:59 GMT</pubDate>
+  </item><item>
+    <title>Introduction</title>
+    <link>https://quartz.jzhao.xyz/DaggerheartCampaign1/Introduction</link>
+    <guid>https://quartz.jzhao.xyz/DaggerheartCampaign1/Introduction</guid>
+    <description><![CDATA[ The intro goes here. ]]></description>
+    <pubDate>Sat, 23 Aug 2025 02:34:35 GMT</pubDate>
+  </item><item>
+    <title>READ ME</title>
+    <link>https://quartz.jzhao.xyz/READ-ME</link>
+    <guid>https://quartz.jzhao.xyz/READ-ME</guid>
+    <description><![CDATA[ Testing purposes. ]]></description>
+    <pubDate>Sat, 23 Aug 2025 02:34:35 GMT</pubDate>
+  </item><item>
+    <title>Welcome to Quartz</title>
+    <link>https://quartz.jzhao.xyz/</link>
+    <guid>https://quartz.jzhao.xyz/</guid>
+    <description><![CDATA[ This is a blank Quartz installation. See the documentation for how to get started. ]]></description>
+    <pubDate>Sat, 23 Aug 2025 00:54:51 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
