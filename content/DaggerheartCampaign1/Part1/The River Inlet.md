@@ -1,1 +1,1 @@
-![The River Inlet](Images/RiverInlet.png)
+![River Inlet](/images/RiverInlet.webp)
