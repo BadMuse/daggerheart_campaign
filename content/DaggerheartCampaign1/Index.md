@@ -5,6 +5,7 @@ longform:
   sceneFolder: /
   scenes:
     - Introduction
+    - Part 1
   sceneTemplate: Templates/Chapter.md
   ignoredFiles: []
 ---
